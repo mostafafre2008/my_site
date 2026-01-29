@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ✨</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة الباسورد -->
+<div id="login">
+  <div class="login-box">
+    <h2>💜 Enter Password 💜</h2>
+    <input type="password" id="password" placeholder="Password" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button onclick="checkPassword()">Enter</button>
+  </div>
+  <div class="hearts"></div>
+</div>
+
+<!-- المحتوى -->
+<div id="content" class="hidden">
+  <!-- الصورة -->
+  <img src="eye/eye.png" class="eyes">
+
+  <!-- العداد -->
+  <div id="timer">
+    <div id="days">0 days</div>
+    <div id="time">00h 00m 00s</div>
+  </div>
+
+  <!-- النص -->
+  <p id="text"></p>
+
+  <!-- التوقيع -->
+  <div class="signature">
+    I love you Malak <img src="eye/sparkle.png" class="emoji">
+  </div>
+</div>
+
+<!-- الموسيقى -->
+<audio id="bgMusic" loop muted>
+  <source src="audio/song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- السكربت -->
+<script src="script.js"></script>
+<script>
+  // تشغيل الأغنية بعد إدخال الباسورد
+  function playMusic() {
+    const music = document.getElementById("bgMusic");
+    if (music) {
+      music.muted = false;
+      music.volume = 0.7;
+      music.play().catch(() => {});
+    }
+  }
+</script>
+
+</body>
+</html>
